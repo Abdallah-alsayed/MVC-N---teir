@@ -1,0 +1,11 @@
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\bin\Debug\net6.0\TaskManagement.DataAccess.deps.json
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\bin\Debug\net6.0\TaskManagement.DataAccess.dll
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\bin\Debug\net6.0\TaskManagement.DataAccess.pdb
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\TaskManagement.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\TaskManagement.DataAccess.AssemblyInfoInputs.cache
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\TaskManagement.DataAccess.AssemblyInfo.cs
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\TaskManagement.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\TaskManagement.DataAccess.dll
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\refint\TaskManagement.DataAccess.dll
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\TaskManagement.DataAccess.pdb
+C:\Users\TECHNO\Downloads\TaskManagementProject\TaskManagement\TaskManagement.DataAccess\obj\Debug\net6.0\ref\TaskManagement.DataAccess.dll

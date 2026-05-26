@@ -1,0 +1,42 @@
+﻿@model List<TaskManagement.DataAccess.Task>
+
+@{
+    ViewData["Title"] = "Task Management";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Task Management System</h1>
+    <p>N-tier Architecture Assignment</p>
+</div>
+
+<div class="container mt-4">
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var task in Model)
+            {
+                <tr>
+                    <td>@task.Id</td>
+                    <td>@task.Title</td>
+                    <td>@task.Description</td>
+                    <td>@(task.IsCompleted ? "Completed" : "Pending")</td>
+                    <td>
+                        <!-- 4. أضف زر "حذف" بجانب كل مهمة داخل Index.cshtml بحيث يتم إرسال الطلب عند الضغط عليه. -->
+                        <form asp-action="DeleteTask" method="post" onsubmit="return confirm('Are you sure you want to delete this task?');">
+                            <input type="hidden" name="id" value="@task.Id" />
+                            <button type="submit" class="btn btn-danger btn-sm">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
